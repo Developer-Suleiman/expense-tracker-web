@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+
+# Secrets: never commit real .env files
+.env
+.env.*
+!.env.example
+
+.vscode/
+.DS_Store
